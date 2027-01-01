@@ -1,0 +1,27 @@
+Pulse 1.2 for Windows
+
+Pulse is an independent monitor for Codex. Install the Codex CLI or open
+the Windows desktop app with Codex, then start Pulse.
+https://developers.openai.com/codex/app/windows/
+
+If already signed in, click Refresh. Otherwise select Sign in with Codex
+and complete sign-in in your browser. If no browser opens, sign in from
+Codex itself and click Refresh. Pulse uses your existing Codex session.
+Changing accounts in Codex affects Pulse too.
+
+Usage includes local history for all Codex accounts sharing the same
+Codex home folder. Account limits and daily totals depend on availability.
+Agents estimates activity from unfinished turns seen in the last five
+minutes. Task text can be sensitive. Take care when sharing your screen.
+
+Remove Pulse from Windows Settings > Apps > Installed apps.
+Uninstalling Pulse leaves Codex, its sign-in, history and Pulse preferences intact.
+
+
+Android phone link
+Choose Pair phone on Windows. Save Pulse-pair.json and transfer it privately
+to Android. Import it in Pulse and allow notifications. Delete both files
+after pairing. Keep Windows Pulse running on the same private network.
+Allow incoming TCP 48736 for Pulse on your private network only.
+Anyone with the file on your network can see usage and agent messages.
+Use Phone On to revoke access. Revoke before uninstalling.

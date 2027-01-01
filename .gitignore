@@ -1,0 +1,21 @@
+# Keep local history, keys, pairing files and generated builds out by default.
+*
+!/.gitignore
+!/README.md
+!/windows/
+!/windows/*.cs
+!/windows/Pulse.ico
+!/windows/Pulse.iss
+!/windows/Guide.txt
+!/windows/build.ps1
+!/android/
+!/android/Main.java
+!/android/Monitor.java
+!/android/Wire.java
+!/android/build.ps1
+!/android/AndroidManifest.xml
+!/android/res/
+!/android/res/drawable/
+!/android/res/drawable/status.xml
+!/android/res/drawable-nodpi/
+!/android/res/drawable-nodpi/pulse.png
