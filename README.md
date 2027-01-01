@@ -2,6 +2,18 @@
 
 Pulse is an independent Codex usage monitor for Windows with an optional Android companion. The Windows app reads the local Codex session and shows daily token totals, account limits, credits and active tasks. Android displays the dashboard and an ongoing notification with remaining usage and the estimated agent count.
 
+## Screenshots
+
+Both Windows views use sample data.
+
+**Usage** shows daily token totals, remaining limits and credit balance.
+
+![Pulse Usage tab with a seven-day token chart, three running agents and remaining limits](docs/screenshots/usage.png)
+
+**Agents** shows each task, the latest action and the agent’s progress update.
+
+![Pulse Agents tab showing three example tasks and their latest updates](docs/screenshots/agents.png)
+
 ## Windows
 
 Use 64-bit Windows 10 or 11, PowerShell 7.3 or newer and the .NET Framework 4.8 compiler. Install the Codex CLI or open the desktop app with Codex. Run these commands from the repository root.
