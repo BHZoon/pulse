@@ -29,6 +29,12 @@ Choose **Sign in with Codex** if needed. Codex handles browser authentication. A
 
 ## Android
 
+The Android dashboard shows daily usage, remaining limits and the active agent count. This screenshot was edited to show sample data.
+
+<p align="center">
+  <img src="docs/screenshots/android.png" width="340" alt="Pulse on Android showing seven days of token usage, remaining weekly allowance and three active agents">
+</p>
+
 Build on Windows with PowerShell 7.3+, JDK 17 on PATH, Android SDK Platform 35 and Build Tools 35.0.0. Set `ANDROID_HOME` to the SDK directory. Android 8 or later is required.
 
 ```powershell
